@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Quản lý Xử phạt",
+  "description": "Hệ thống quản lý kiểm tra, lập biên bản vi phạm hành chính và ban hành quyết định xử phạt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
